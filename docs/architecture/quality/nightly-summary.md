@@ -1,6 +1,6 @@
 # Quality Metrics Summary
 
-> Auto-generated on 2026-12-01 by nightly quality workflow
+> Auto-generated on 2026-12-03 by nightly quality workflow
 
 ## Overview
 
